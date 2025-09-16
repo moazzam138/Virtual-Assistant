@@ -27,9 +27,10 @@ window.addEventListener('load', () => {
         }, 1000); 
 });
 
+
 function getNews() {
     speak("Opening the latest news for you.");
-    window.open("https://news.google.com/topstories?hl=en-IN&gl=IN&ceid=IN:en", "_blank");
+    window.open(CONFIG.NEWS_URL, "_blank");
 }
 
 
